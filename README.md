@@ -62,6 +62,7 @@ Explore my repositories to see my analytical process, code, and project findings
 
 **Coursera IBM Data Science Programme**
 - Data Analytics and Data Science training
+- July 2026 - Present
 
 ## Connect With Me
 

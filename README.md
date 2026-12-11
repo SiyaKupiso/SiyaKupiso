@@ -1,70 +1,66 @@
 # Siyabonga Kupiso
+
 ### Aspiring Data Analyst | SQL | Python | Business Intelligence
 
-Welcome to my GitHub portfolio!
+Welcome to my data analytics portfolio.
 
-I am an aspiring Data Analyst with a professional background in engineering, fibre network planning and project coordination. I am currently developing my technical capabilities in data analytics, programming and business intelligence.
+I am an aspiring Data Analyst with a background in engineering, fibre network planning and project coordination. I am developing practical skills in data analysis, programming and business intelligence, with a focus on turning data into clear, useful insights that support better decisions.
 
-My interest lies in transforming raw data into meaningful insights that support informed decision-making and solve practical business problems.
-
-I enjoy exploring datasets, identifying patterns, developing visualisations and communicating analytical findings.
+I enjoy exploring datasets, investigating business questions, identifying patterns and communicating findings through reports and visualisations.
 
 ---
 
 ## About Me
 
 - Currently studying towards a **Diploma in Systems Development** at Boston City Campus.
-- Completed / pursuing professional data analytics training through the **ALX Data Science Programme**.
-- Experienced in technical project planning, engineering coordination and problem-solving.
-- Developing practical skills through SQL, Python, data analysis and visualisation projects.
-- Interested in opportunities within Data Analytics and Business Intelligence.
+- Developing data analytics skills through the **ALX Data Science Programme** and IBM-related data science coursework.
+- Bring professional experience in engineering, technical planning, project coordination and problem-solving.
+- Building a portfolio of practical SQL, Python, data visualisation and dashboard projects.
+- Interested in **Junior Data Analyst**, **Data Analyst** and **Reporting Analyst** opportunities.
 
 ## Technical Skills
 
-| Category | Technologies |
+| Area | Tools and technologies |
 |---|---|
-| Programming & Analysis | Python, Pandas, NumPy |
+| Data analysis | Python, Pandas, NumPy |
 | Databases | SQL, MySQL |
-| Data Visualisation | Matplotlib, Seaborn, Plotly |
-| Business Intelligence | Power BI, Microsoft Excel |
-| Dashboard Development | Plotly Dash |
-| Geospatial Analysis | Folium |
-| Development Tools | Jupyter Notebook, Google Colab, Git, GitHub |
+| Data visualisation | Matplotlib, Seaborn, Plotly |
+| Business intelligence | Power BI, Microsoft Excel |
+| Dashboard development | Plotly Dash |
+| Geospatial visualisation | Folium |
+| Development tools | Jupyter Notebook, Google Colab, Git, GitHub |
 
-**Current proficiency levels:**
-- SQL: Intermediate
-- Power BI: Basic
-- Microsoft Excel: Basic
-- Python and associated analytical libraries: Developing
+### Current proficiency
 
-## Featured Projects
+- **SQL:** Intermediate
+- **Power BI:** Basic
+- **Microsoft Excel:** Basic
+- **Python and data analysis libraries:** Developing through coursework and practical projects
 
-My portfolio showcases practical projects and assignments covering:
+## Selected Projects
 
-- SQL Data Analysis
-- Python Data Analysis
-- Data Cleaning and Exploratory Data Analysis
-- Data Visualisation
-- Interactive Business Intelligence Dashboards
-- Statistical Analysis
+| Project | Focus |
+|---|---|
+| [Retail Sales Analysis (SQL)](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis) | SQL queries, data cleaning, exploratory analysis and retail business questions |
+| [Data Science Projects](https://github.com/SiyaKupiso/DataScienceProjects) | Coursework and developing data science projects |
 
-Explore my repositories to see my analytical process, code, and project findings.
+I am continuing to expand this portfolio with practical projects in Python analysis, business reporting and data visualisation.
 
 ## Education & Professional Development
 
-**Boston City Campus**
-- Diploma in Systems Development
-- February 2026 – Present
+**Boston City Campus**  
+Diploma in Systems Development | February 2026 – Present
 
-**Cape Peninsula University of Technology**
-- Diploma in Mechanical Engineering
-- February 2016 - October 2020
+**Cape Peninsula University of Technology**  
+Diploma in Mechanical Engineering | 2016 – 2020
 
-**Coursera IBM Data Science Programme**
-- Data Analytics and Data Science training
-- July 2026 - Present
+**ALX Data Science Programme**  
+Data science and analytics training
 
-## Connect With Me
+**IBM Data Science coursework — Coursera**  
+Data science and analytics coursework
+
+## Connect
 
 - **LinkedIn:** [Siyabonga Kupiso](https://www.linkedin.com/in/siyabonga-kupiso)
 - **GitHub:** [SiyaKupiso](https://github.com/SiyaKupiso)
@@ -73,4 +69,3 @@ Explore my repositories to see my analytical process, code, and project findings
 ---
 
 *I believe in continuous learning, practical problem-solving and using data to create meaningful impact.*
-

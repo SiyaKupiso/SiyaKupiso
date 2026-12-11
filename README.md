@@ -1,6 +1,6 @@
 # Siyabonga Kupiso
 
-### Aspiring Data Analyst | SQL | Python | Business Intelligence
+### Aspiring Data Analyst | SQL | PostgreSQL | Python | Business Intelligence
 
 Welcome to my data analytics portfolio.
 
@@ -15,7 +15,7 @@ I enjoy exploring datasets, investigating business questions, identifying patter
 - Currently studying towards a **Diploma in Systems Development** at Boston City Campus.
 - Developing data analytics skills through the **ALX Data Science Programme** and IBM-related data science coursework.
 - Bring professional experience in engineering, technical planning, project coordination and problem-solving.
-- Building a portfolio of practical SQL, Python, data visualisation and dashboard projects.
+- Building a portfolio of practical SQL, PostgreSQL, Python, data visualisation and dashboard projects.
 - Interested in **Junior Data Analyst**, **Data Analyst** and **Reporting Analyst** opportunities.
 
 ## Technical Skills
@@ -23,7 +23,8 @@ I enjoy exploring datasets, investigating business questions, identifying patter
 | Area | Tools and technologies |
 |---|---|
 | Data analysis | Python, Pandas, NumPy |
-| Databases | SQL, MySQL |
+| Databases | PostgreSQL, MySQL |
+| Query language | SQL |
 | Data visualisation | Matplotlib, Seaborn, Plotly |
 | Business intelligence | Power BI, Microsoft Excel |
 | Dashboard development | Plotly Dash |
@@ -41,7 +42,7 @@ I enjoy exploring datasets, investigating business questions, identifying patter
 
 | Project | Focus |
 |---|---|
-| [Retail Sales Analysis (SQL)](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis) | SQL queries, data cleaning, exploratory analysis and retail business questions |
+| [Retail Sales Analysis (PostgreSQL & SQL)](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis) | PostgreSQL database workflow, SQL queries, data cleaning, exploratory analysis and retail business questions |
 | [Data Science Projects](https://github.com/SiyaKupiso/DataScienceProjects) | Coursework and developing data science projects |
 
 I am continuing to expand this portfolio with practical projects in Python analysis, business reporting and data visualisation.

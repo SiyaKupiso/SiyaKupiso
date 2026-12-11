@@ -40,12 +40,11 @@ I enjoy exploring datasets, investigating business questions, identifying patter
 
 ## Selected Projects
 
-| Project | Focus |
+| Portfolio | Focus |
 |---|---|
-| [Retail Sales Analysis (PostgreSQL & SQL)](https://github.com/SiyaKupiso/SQL_Project1_Retail-Sales-Analysis) | PostgreSQL database workflow, SQL queries, data cleaning, exploratory analysis and retail business questions |
-| [Data Science Projects](https://github.com/SiyaKupiso/DataScienceProjects) | Coursework and developing data science projects |
+| [Data Analytics Portfolio](https://github.com/SiyaKupiso/DataScienceProjects) | A collection of practical projects covering PostgreSQL, SQL, SQLite, Python, data analysis, regression and interactive dashboards. |
 
-I am continuing to expand this portfolio with practical projects in Python analysis, business reporting and data visualisation.
+The portfolio repository serves as the central index for individual projects, their documentation, datasets and analysis files. I am continuing to expand it with practical work in business reporting and data visualisation.
 
 ## Education & Professional Development
 

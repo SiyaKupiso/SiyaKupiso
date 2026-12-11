@@ -56,6 +56,10 @@ Explore my repositories to see my analytical process, code, and project findings
 - Diploma in Systems Development
 - February 2026 – Present
 
+**Cape Peninsula University of Technology**
+- Diploma in Mechanical Engineering
+- February 2016 - October 2020
+
 **Coursera IBM Data Science Programme**
 - Data Analytics and Data Science training
 

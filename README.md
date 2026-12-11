@@ -13,7 +13,7 @@ I enjoy exploring datasets, investigating business questions, identifying patter
 ## About Me
 
 - Currently studying towards a **Diploma in Systems Development** at Boston City Campus.
-- Developing data analytics skills through the **ALX Data Science Programme** and IBM-related data science coursework.
+- Developing data analytics skills through **IBM Data Science coursework on Coursera** and practical project work.
 - Bring professional experience in engineering, technical planning, project coordination and problem-solving.
 - Building a portfolio of practical SQL, PostgreSQL, Python, data visualisation and dashboard projects.
 - Interested in **Junior Data Analyst**, **Data Analyst** and **Reporting Analyst** opportunities.
@@ -53,9 +53,6 @@ Diploma in Systems Development | February 2026 – Present
 
 **Cape Peninsula University of Technology**  
 Diploma in Mechanical Engineering | 2016 – 2020
-
-**ALX Data Science Programme**  
-Data science and analytics training
 
 **IBM Data Science coursework — Coursera**  
 Data science and analytics coursework
